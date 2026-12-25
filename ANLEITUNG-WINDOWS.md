@@ -26,8 +26,8 @@ Tipp: Rechtsklick auf **FLOH IPTV.exe** → **Weitere Optionen anzeigen** → **
 ## Playlist eintragen
 
 1. FLOH IPTV öffnen und auf den Bildschirm klicken (oder **Enter** drücken).
-2. Auf *Playlist link* klicken, den Link deines Anbieters einfügen (**Strg + V**) und **Enter**
-   drücken.
+2. Auf *Playlist-Link* klicken, den Link deines Anbieters einfügen (**Strg + V**) und **Enter**
+   drücken; mit Server, Benutzername und Passwort stattdessen auf *Xtream-Codes-Login* klicken.
 3. **Esc** drücken: die Senderliste lädt. Das Programm (EPG) holt sich die App aus der Playlist,
    sonst kannst du den EPG-Link in den Einstellungen eintragen.
 
@@ -54,7 +54,8 @@ Mit der Tastatur:
 | Esc oder Rücktaste | zurück; auf der Startseite zweimal: beenden |
 | Bild auf / Bild ab | nächster / vorheriger Sender |
 | 0–9 | Sendernummer |
-| I | Infoleiste |
+| I | Infoleiste, noch einmal: Optionen (Tonspur, Favorit) |
+| Bei einem Film | Links / Rechts springen, Enter Pause, Hoch Optionen, Runter Liste |
 | P | letzter Sender |
 | Y | Favorit an / aus |
 | G | Favoriten |
@@ -64,8 +65,14 @@ Mit der Tastatur:
 
 ## Updates
 
-Die neue ZIP-Datei genauso entpacken und den alten Ordner **FLOH IPTV** ersetzen.
-Einstellungen und Favoriten bleiben erhalten (sie liegen nicht im Programmordner).
+Ab Version 1.8.0 sucht die App selbst nach einer neuen Version, lädt sie im Hintergrund und
+installiert sie, wenn du das Fenster schließt. Einstellungen und Favoriten bleiben erhalten.
+*Einstellungen → Neue Version* installiert sie sofort, *Einstellungen → Nach neuen Versionen
+suchen* schaltet das ab.
+
+Von einer Version vor 1.8.0 aus oder wenn der Programmordner schreibgeschützt ist: die neue
+ZIP-Datei wie gehabt entpacken und den alten Ordner **FLOH IPTV** ersetzen (Einstellungen und
+Favoriten liegen nicht darin).
 
 ## Wenn die App nicht startet
 

@@ -3,7 +3,7 @@
 *English · [Deutsch](README.de.md)*
 
 A fast IPTV player for **Samsung TVs**, **Fire TV**, **Android TV** and **Windows**.
-It brings no channels: you enter the M3U link of your own provider.
+It brings no channels: you enter the M3U link or the Xtream Codes login of your own provider.
 
 ![Home screen](bilder/start.png)
 
@@ -33,6 +33,11 @@ It has eight invented channels with demo pictures and a guide of their own.
 - **A channel that freezes** is reopened by the app itself, which then moves to another version
   (SD instead of HD, for example) or the next channel.
 - **"Smart" picture format**: SD channels fill the whole picture instead of staying narrow.
+- **Enter the playlist on your phone** (Fire TV, Android TV): scan the QR code on the TV and paste
+  the link, straight to the TV over your own Wi-Fi.
+- **M3U link or Xtream Codes login** (server, user name, password).
+- **Films** from your playlist: pause, jump, and go on later where you stopped.
+- **Audio tracks**: pick the language when a channel or film has several.
 - **Several playlists** side by side, each with its own favorites and guide; switch between
   them in the settings.
 - **Playlist reload** from every minute to once a week, also while the app runs, for providers
@@ -44,6 +49,9 @@ It has eight invented channels with demo pictures and a guide of their own.
   Android TV, Windows) or the bit rate (Samsung).
 - **Settings** for buffering, zapping, picture format and the guide, with the load times measured
   on your device.
+- **Keeps itself up to date** (Fire TV, Android TV, Windows): a new version is loaded by the app
+  itself; a Samsung TV tells you when one is out. Can be turned off.
+- **English and German**, following the language of your device.
 - **On a PC with mouse and keyboard**: pointing selects, a click plays, the wheel scrolls.
 
 | Channel list | TV guide |

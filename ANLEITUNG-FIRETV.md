@@ -27,11 +27,19 @@ die Installation unbekannter Apps für Downloader, wenn das Gerät danach fragt.
 
 ## Playlist eintragen
 
-1. FLOH IPTV öffnen und **OK** drücken, dann auf *Playlist link* noch einmal **OK**.
-2. Den Playlist-Link deines Anbieters mit der Bildschirmtastatur eintippen und mit
-   **⏯ (Weiter)** bestätigen.
-3. **Zurück** drücken: die Senderliste lädt. Das Programm (EPG) holt sich die App aus der
-   Playlist, sonst kannst du den EPG-Link in den Einstellungen eintragen.
+Am einfachsten mit dem Handy:
+
+1. FLOH IPTV öffnen und **OK** drücken, dann auf *Playlist am Handy eingeben* noch einmal **OK**.
+2. Den QR-Code auf dem Fernseher mit dem Handy scannen (oder die Adresse daneben im Browser
+   öffnen). Das Handy muss im selben WLAN sein.
+3. Den Playlist-Link deines Anbieters oder deinen Xtream-Codes-Login einfügen und absenden: die
+   Senderliste lädt.
+
+Ohne Handy: in den Einstellungen auf *Playlist-Link* (oder *Xtream-Codes-Login*) **OK** drücken,
+mit der Bildschirmtastatur eintippen, mit **⏯ (Weiter)** bestätigen und **Zurück** drücken.
+
+Das Programm (EPG) holt sich die App aus der Playlist, sonst kannst du den Link in den
+Einstellungen unter *Link zum TV-Programm* eintragen.
 
 ## Bedienung mit der Fire-TV-Fernbedienung
 
@@ -40,9 +48,13 @@ die Installation unbekannter Apps für Downloader, wenn das Gerät danach fragt.
 | OK (Mitte) | Senderliste öffnen, Sender abspielen |
 | Hoch / Runter | nächster / vorheriger Sender |
 | ⏩ / ⏪ | Sender weiter / zurück, in der Liste eine Seite |
-| ⏯ | Infoleiste; in der Senderliste: Optionen (Favorit, Sender oder Gruppe ausblenden) |
+| ⏯ | Infoleiste, noch einmal: Optionen (Tonspur, Favorit); in der Senderliste: Optionen (Favorit, Sender oder Gruppe ausblenden) |
 | ☰ (Menü) | Einstellungen |
 | Zurück | Infoleiste weg, dann Startseite; auf der Startseite zweimal: beenden |
+
+Bei einem Film: Links / Rechts springen (gedrückt halten für größere Sprünge), ⏩ / ⏪ fünf Minuten,
+OK oder ⏯ Pause, Hoch Optionen (Tonspur, von vorn), Runter Liste. Beim nächsten Mal geht der Film
+dort weiter, wo du aufgehört hast.
 
 Fernbedienungen mit Farb- und Kanaltasten (viele Android-TV-Geräte) funktionieren wie am
 Samsung-Fernseher: GELB Favorit (in der Senderliste: Optionen), GRÜN Favoriten, BLAU Einstellungen, CH+/CH- Sender.
@@ -51,5 +63,11 @@ Samsung-Fernseher: GELB Favorit (in der Senderliste: Optionen), GRÜN Favoriten,
 
 ## Updates
 
-Die neue APK genauso mit Downloader installieren. Sie ersetzt die alte Version;
-Einstellungen und Favoriten bleiben erhalten.
+Ab Version 1.8.0 sucht die App selbst nach einer neuen Version, lädt sie und fragt, ob sie
+installiert werden soll. Wähle *Jetzt installieren*, bestätige im Fenster von Android und öffne
+die App danach wieder. Einstellungen und Favoriten bleiben erhalten. Beim ersten Mal will das
+Gerät vielleicht noch deine Erlaubnis: Schalte *Unbekannte Apps installieren* für FLOH IPTV ein,
+wie schon für Downloader.
+
+Unter *Einstellungen → Nach neuen Versionen suchen* schaltest du das ab. Die neue APK mit
+Downloader zu installieren geht weiterhin; von einer Version vor 1.8.0 aus ist es der einzige Weg.

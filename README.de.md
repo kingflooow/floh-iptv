@@ -3,7 +3,8 @@
 *[English](README.md) · Deutsch*
 
 Ein schneller IPTV-Player für **Samsung-Fernseher**, **Fire TV**, **Android TV** und **Windows**.
-Die App bringt keine Sender mit: Du trägst den M3U-Link deines eigenen Anbieters ein.
+Die App bringt keine Sender mit: Du trägst den M3U-Link oder den Xtream-Codes-Login deines eigenen
+Anbieters ein.
 
 ![Startseite](bilder/start.png)
 
@@ -33,6 +34,11 @@ Sie enthält acht erfundene Sender mit eigenen Demo-Bildern und Programm.
 - **Hängt ein Sender**, wählt die App ihn selbst neu an und weicht danach auf eine andere
   Fassung (z. B. SD statt HD) oder den nächsten Sender aus.
 - **Bildformat „Smart“**: SD-Sender füllen das ganze Bild statt schmal zu bleiben.
+- **Playlist am Handy eingeben** (Fire TV, Android TV): QR-Code am Fernseher scannen und den Link
+  einfügen, er geht über dein eigenes WLAN direkt an den Fernseher.
+- **M3U-Link oder Xtream-Codes-Login** (Server, Benutzername, Passwort).
+- **Filme** aus deiner Playlist: anhalten, springen und später dort weiterschauen, wo du warst.
+- **Tonspuren**: Sprache wählen, wenn ein Sender oder Film mehrere hat.
 - **Mehrere Playlists** nebeneinander, jede mit eigenen Favoriten und eigenem Programm; gewechselt
   wird in den Einstellungen.
 - **Playlist neu laden** von jeder Minute bis einmal pro Woche, auch während die App läuft, für
@@ -44,6 +50,9 @@ Sie enthält acht erfundene Sender mit eigenen Demo-Bildern und Programm.
   Android TV, Windows) oder die Bitrate (Samsung).
 - **Einstellungen** für Puffer, Senderwechsel, Bildformat und Programm, dazu die auf deinem
   Gerät gemessenen Ladezeiten.
+- **Hält sich selbst aktuell** (Fire TV, Android TV, Windows): Die App lädt eine neue Version von
+  allein; ein Samsung-Fernseher sagt Bescheid, wenn es eine gibt. Lässt sich abschalten.
+- **Deutsch und Englisch**, je nach Sprache deines Geräts.
 - **Am PC mit Maus und Tastatur**: zeigen wählt aus, Klick spielt ab, das Mausrad blättert.
 
 | Senderliste | Programm |

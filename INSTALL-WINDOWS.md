@@ -25,7 +25,8 @@ shortcut)** to start the app from the desktop.
 ## Entering your playlist
 
 1. Open FLOH IPTV and click the screen (or press **Enter**).
-2. Click *Playlist link*, paste your provider's link (**Ctrl + V**) and press **Enter**.
+2. Click *Playlist link*, paste your provider's link (**Ctrl + V**) and press **Enter**; with
+   server, user name and password click *Xtream Codes login* instead.
 3. Press **Esc**: the channel list loads. The app takes the TV guide (EPG) from the playlist;
    otherwise you can enter a guide link in the settings.
 
@@ -52,7 +53,8 @@ With the keyboard:
 | Esc or Backspace | back; twice on Home: exit |
 | Page Up / Page Down | next / previous channel |
 | 0–9 | channel number |
-| I | info bar |
+| I | info bar, once more: options (audio track, favorite) |
+| In a film | Left / Right jump, Enter pause, Up options, Down the list |
 | P | last channel |
 | Y | favorite on / off |
 | G | favorites |
@@ -62,8 +64,12 @@ With the keyboard:
 
 ## Updates
 
-Unzip the new ZIP file the same way and replace the old **FLOH IPTV** folder.
-Settings and favorites stay (they are not kept in the program folder).
+From version 1.8.0 on, the app looks for a new version by itself, loads it in the background and
+installs it when you close the window. Settings and favorites stay. *Settings → New version*
+installs it right away, *Settings → Look for new versions* turns this off.
+
+From a version before 1.8.0, or if the program folder is write-protected: unzip the new ZIP file
+as before and replace the old **FLOH IPTV** folder (settings and favorites are not kept in it).
 
 ## If the app does not start
 

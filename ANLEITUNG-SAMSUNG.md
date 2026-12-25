@@ -35,7 +35,8 @@ bringt keine Sender mit: Du trägst den Playlist-Link deines eigenen Anbieters e
 ## 3. Playlist eintragen
 
 1. FLOH IPTV öffnen und **OK** drücken.
-2. Den Playlist-Link deines Anbieters eintragen. Das Programm (EPG) holt sich die App aus der
+2. Den Playlist-Link deines Anbieters eintragen, oder unter *Xtream-Codes-Login* Server,
+   Benutzername und Passwort. Das Programm (EPG) holt sich die App aus der
    Playlist, sonst kannst du den EPG-Link in den Einstellungen (**BLAUE** Taste) eintragen.
 
 ## Bedienung
@@ -45,6 +46,8 @@ bringt keine Sender mit: Du trägst den Playlist-Link deines eigenen Anbieters e
 | OK | Senderliste öffnen, Sender abspielen |
 | Hoch / Runter, CH+ / CH- | nächster / vorheriger Sender |
 | Links / Rechts in der Liste | ganze Seite blättern |
+| Rechts im Vollbild | Infoleiste, noch einmal: Optionen (Tonspur, Favorit) |
+| Bei einem Film | Links / Rechts springen, OK Pause, Hoch Optionen, Runter Liste |
 | GELB | Vollbild: Favorit an/aus; Senderliste: Optionen (Favorit, Sender oder Gruppe ausblenden) |
 | GRÜN | Favoriten |
 | BLAU | Einstellungen |
@@ -55,7 +58,9 @@ bringt keine Sender mit: Du trägst den Playlist-Link deines eigenen Anbieters e
 
 ## Updates und Hinweise
 
-- Ein Update installierst du genauso mit der neuen Datei. Einstellungen und Favoriten bleiben erhalten.
+- Ab Version 1.8.0 sagt die App einmal Bescheid, wenn es eine neue Version gibt. Ein Samsung-Fernseher
+  lässt keine App etwas installieren, deshalb installierst du sie genauso mit der neuen Datei.
+  Einstellungen und Favoriten bleiben erhalten.
 - Nach einem großen Firmware-Update des Fernsehers kann die App verschwinden. Dann einfach neu installieren.
 - Hängt ein Sender, wählt die App ihn selbst neu an und weicht danach auf eine andere Fassung oder den
   nächsten Sender aus. Das lässt sich in den Einstellungen anpassen.

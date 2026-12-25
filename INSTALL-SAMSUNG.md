@@ -36,7 +36,8 @@ enter the playlist link of your own provider.
 ## 3. Enter your playlist
 
 1. Open FLOH IPTV and press **OK**.
-2. Enter your provider's playlist link. The app takes the TV guide (EPG) from the playlist;
+2. Enter your provider's playlist link, or server, user name and password under *Xtream Codes
+   login*. The app takes the TV guide (EPG) from the playlist;
    otherwise you can enter a guide link in the settings (**BLUE** key).
 
 ## Remote control
@@ -46,6 +47,8 @@ enter the playlist link of your own provider.
 | OK | open the channel list, play a channel |
 | Up / Down, CH+ / CH- | next / previous channel |
 | Left / Right in the list | a whole page |
+| Right in full screen | info bar, once more: options (audio track, favorite) |
+| In a film | Left / Right jump, OK pause, Up options, Down the list |
 | YELLOW | full screen: favorite on/off; channel list: options (favorite, hide a channel or group) |
 | GREEN | favorites |
 | BLUE | settings |
@@ -56,7 +59,8 @@ enter the playlist link of your own provider.
 
 ## Updates and notes
 
-- Install an update the same way with the new file. Settings and favorites stay.
+- From version 1.8.0 on, the app tells you once when a new version is out. A Samsung TV lets no app
+  install anything, so install it the same way with the new file. Settings and favorites stay.
 - After a big firmware update of the TV the app may disappear. Then simply install it again.
 - If a channel freezes, the app reopens it by itself, then moves to another version or the next
   channel. You can change this in the settings.

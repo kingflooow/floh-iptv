@@ -36,7 +36,9 @@ Sie enthält acht erfundene Sender mit eigenen Demo-Bildern und Programm.
 - **Bildformat „Smart“**: SD-Sender füllen das ganze Bild statt schmal zu bleiben.
 - **Playlist am Handy eingeben** (Fire TV, Android TV): QR-Code am Fernseher scannen und den Link
   einfügen, er geht über dein eigenes WLAN direkt an den Fernseher.
-- **M3U-Link oder Xtream-Codes-Login** (Server, Benutzername, Passwort).
+- **M3U-Link oder Xtream-Codes-Login** (Server, Benutzername, Passwort), auch eine auf Google
+  Drive freigegebene Datei.
+- **Große Playlists**: Listen mit 100 MB und mehr laden, ohne dass der Fernseher hängt.
 - **Filme** aus deiner Playlist: anhalten, springen und später dort weiterschauen, wo du warst.
 - **Tonspuren**: Sprache wählen, wenn ein Sender oder Film mehrere hat.
 - **Mehrere Playlists** nebeneinander, jede mit eigenen Favoriten und eigenem Programm; gewechselt
@@ -50,8 +52,8 @@ Sie enthält acht erfundene Sender mit eigenen Demo-Bildern und Programm.
   Android TV, Windows) oder die Bitrate (Samsung).
 - **Einstellungen** für Puffer, Senderwechsel, Bildformat und Programm, dazu die auf deinem
   Gerät gemessenen Ladezeiten.
-- **Hält sich selbst aktuell** (Fire TV, Android TV, Windows): Die App lädt eine neue Version von
-  allein; ein Samsung-Fernseher sagt Bescheid, wenn es eine gibt. Lässt sich abschalten.
+- **Hält sich selbst aktuell**, auf jedem Gerät: Die App lädt eine neue Version von allein. Lässt
+  sich abschalten.
 - **Deutsch und Englisch**, je nach Sprache deines Geräts.
 - **Am PC mit Maus und Tastatur**: zeigen wählt aus, Klick spielt ab, das Mausrad blättert.
 

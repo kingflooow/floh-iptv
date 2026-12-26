@@ -2,7 +2,7 @@
 
 *English · [Deutsch](DATENSCHUTZ.md)*
 
-As of 25 December 2026
+As of 26 December 2026
 
 FLOH IPTV does not collect, store or transmit personal data to its developers or to third
 parties.
@@ -18,7 +18,7 @@ parties.
   on the internet, these servers see your IP address. Their handling of data is governed by
   your provider's privacy policy.
 - **Looking for new versions**: at the start and once a day the app asks GitHub (github.com) for the
-  newest version and, on Android and Windows, loads it from there. GitHub sees your IP address and
+  newest version and loads it from there. GitHub sees your IP address and
   your device's browser identification, as on any website, but nothing about your playlist or what
   you watch. *Settings → Look for new
   versions* turns this off. GitHub's privacy policy applies.

@@ -58,9 +58,11 @@ bringt keine Sender mit: Du trägst den Playlist-Link deines eigenen Anbieters e
 
 ## Updates und Hinweise
 
-- Ab Version 1.8.0 sagt die App einmal Bescheid, wenn es eine neue Version gibt. Ein Samsung-Fernseher
-  lässt keine App etwas installieren, deshalb installierst du sie genauso mit der neuen Datei.
-  Einstellungen und Favoriten bleiben erhalten.
+- Ab Version 1.9.0 lädt die App eine neue Version selbst und startet sie beim nächsten Öffnen.
+  Einstellungen und Favoriten bleiben erhalten. *Einstellungen → Nach neuen Versionen suchen*
+  schaltet das ab.
+- Von einer älteren Version aus installierst du die neue Datei einmal genauso wie beim ersten Mal.
+  Hin und wieder braucht eine Version das noch einmal, dann sagt die App Bescheid.
 - Nach einem großen Firmware-Update des Fernsehers kann die App verschwinden. Dann einfach neu installieren.
 - Hängt ein Sender, wählt die App ihn selbst neu an und weicht danach auf eine andere Fassung oder den
   nächsten Sender aus. Das lässt sich in den Einstellungen anpassen.

@@ -59,8 +59,10 @@ enter the playlist link of your own provider.
 
 ## Updates and notes
 
-- From version 1.8.0 on, the app tells you once when a new version is out. A Samsung TV lets no app
-  install anything, so install it the same way with the new file. Settings and favorites stay.
+- From version 1.9.0 on, the app loads a new version by itself and starts it the next time you open
+  it. Settings and favorites stay. *Settings → Look for new versions* turns this off.
+- From an older version, install the new file once the same way as the first time. Now and then a
+  release needs that again; the app tells you then.
 - After a big firmware update of the TV the app may disappear. Then simply install it again.
 - If a channel freezes, the app reopens it by itself, then moves to another version or the next
   channel. You can change this in the settings.

@@ -35,7 +35,9 @@ It has eight invented channels with demo pictures and a guide of their own.
 - **"Smart" picture format**: SD channels fill the whole picture instead of staying narrow.
 - **Enter the playlist on your phone** (Fire TV, Android TV): scan the QR code on the TV and paste
   the link, straight to the TV over your own Wi-Fi.
-- **M3U link or Xtream Codes login** (server, user name, password).
+- **M3U link or Xtream Codes login** (server, user name, password), also a file shared on
+  Google Drive.
+- **Large playlists**: lists of 100 MB and more load without freezing the TV.
 - **Films** from your playlist: pause, jump, and go on later where you stopped.
 - **Audio tracks**: pick the language when a channel or film has several.
 - **Several playlists** side by side, each with its own favorites and guide; switch between
@@ -49,8 +51,8 @@ It has eight invented channels with demo pictures and a guide of their own.
   Android TV, Windows) or the bit rate (Samsung).
 - **Settings** for buffering, zapping, picture format and the guide, with the load times measured
   on your device.
-- **Keeps itself up to date** (Fire TV, Android TV, Windows): a new version is loaded by the app
-  itself; a Samsung TV tells you when one is out. Can be turned off.
+- **Keeps itself up to date** on every device: a new version is loaded by the app itself. Can be
+  turned off.
 - **English and German**, following the language of your device.
 - **On a PC with mouse and keyboard**: pointing selects, a click plays, the wheel scrolls.
 

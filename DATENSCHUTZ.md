@@ -2,7 +2,7 @@
 
 *[English](PRIVACY.md) · Deutsch*
 
-Stand: 25. Dezember 2026
+Stand: 26. Dezember 2026
 
 FLOH IPTV erhebt, speichert und überträgt keine personenbezogenen Daten an die Entwickler
 oder an Dritte.
@@ -19,7 +19,7 @@ oder an Dritte.
   Senderlogos. Dabei sehen diese Server, wie bei jedem Abruf im Internet, deine IP-Adresse.
   Für deren Umgang mit Daten gilt die Datenschutzerklärung deines Anbieters.
 - **Suche nach neuen Versionen**: Beim Start und einmal am Tag fragt die App bei GitHub
-  (github.com) nach der neuesten Version und lädt sie unter Android und Windows von dort. GitHub
+  (github.com) nach der neuesten Version und lädt sie von dort. GitHub
   sieht dabei wie bei jeder Webseite deine IP-Adresse und die Browserkennung deines Geräts, aber
   nichts über deine Playlist oder was du schaust. Unter *Einstellungen → Nach neuen Versionen suchen* schaltest du das ab. Es gilt die
   Datenschutzerklärung von GitHub.
